@@ -286,3 +286,23 @@ pyrightconfig.json
 .env
 db.sqlite3
 media
+# Виртуальное окружение
+myenv/
+
+# Базы данных
+db.sqlite3
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Django лог и прочее
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.idea/
+.vscode/
