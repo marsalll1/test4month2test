@@ -1,0 +1,17 @@
+<h1>Фильмы</h1>
+
+<a href="{% url 'movie_add' %}">Добавить</a>
+<a href="{% url 'login' %}">Войти</a>
+<a href="{% url 'logout' %}">Выйти</a>
+
+<form method="get">
+    <input type="text" name="search">
+    <button type="submit">Поиск</button>
+</form>
+
+{% for movie in movies %}
+    <p>
+        {{ movie.title }} - {{ movie.rating }}
+        <a href="{% url 'movie_detail' movie.pk %}">Подробнее</a>
+    </p>
+{% endfor %}
